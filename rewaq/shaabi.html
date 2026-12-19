@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الشعر الشعبي | رواق</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== شريط التنقل ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">رواق</a>
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="fasih.html">الشعر الفصيح</a></li>
+        <li><a href="shaabi.html" class="active">الشعر الشعبي</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <section class="page-title">
+      <h1>الشعر الشعبي</h1>
+      <p></p>
+    </section>
+
+    <!-- ===== واجهة البحث (تصميم فقط) ===== -->
+    <section class="search-box">
+      <form class="search-form" action="#" method="get" role="search">
+        <div class="field">
+          <label for="poet-name">اسم الشاعر</label>
+          <input type="text" id="poet-name" name="poet" placeholder="اكتب اسم الشاعر">
+        </div>
+        <div class="field">
+          <label for="verse-text">شطر أو بيت من قصيدة</label>
+          <input type="text" id="verse-text" name="verse" placeholder="اكتب جزءاً من القصيدة">
+        </div>
+        <button type="submit" class="btn">بحث</button>
+      </form>
+    </section>
+
+    <div class="ornament">❁ ❁ ❁</div>
+
+    <!-- ===== شبكة بطاقات الشعراء ===== -->
+    <section class="poets-grid">
+
+      <!-- بطاقة شاعر: غيّر الاسم والصورة والرابط -->
+      <article class="poet-card">
+        <a href="samersabeh.html">
+          <img src="images/poets/سمير صبيح.jpg" alt="صورة الشاعر سمير صبيح">
+          <h3>سمير صبيح</h3>
+          <span class="era">المدرسة الشعرية</span>
+        </a>
+      </article>
+
+      <!-- بطاقات مؤقتة "قريباً": احذفها أو استبدلها -->
+      <article class="poet-card soon">
+        <h3>شاعر جديد</h3>
+        <span class="era">قريباً</span>
+      </article>
+
+      <article class="poet-card soon">
+        <h3>شاعر جديد</h3>
+        <span class="era">قريباً</span>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© رواق — منصة الشعر والأدب</p>
+  </footer>
+
+</body>
+</html>

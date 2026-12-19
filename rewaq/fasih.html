@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الشعر الفصيح | رواق</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== شريط التنقل ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">رواق</a>
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="fasih.html" class="active">الشعر الفصيح</a></li>
+        <li><a href="shaabi.html">الشعر الشعبي</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <section class="page-title">
+      <h1>الشعر الفصيح</h1>
+      <p>شعراء العربية الكبار وروائع قصائدهم</p>
+    </section>
+
+    <!-- ===== واجهة البحث (تصميم فقط، بدون برمجة) ===== -->
+    <section class="search-box">
+      <form class="search-form" action="#" method="get" role="search">
+        <div class="field">
+          <label for="poet-name">اسم الشاعر</label>
+          <input type="text" id="poet-name" name="poet" placeholder="مثال: المتنبي">
+        </div>
+        <div class="field">
+          <label for="verse-text">شطر أو بيت من قصيدة</label>
+          <input type="text" id="verse-text" name="verse" placeholder="مثال: على قدر أهل العزم">
+        </div>
+        <button type="submit" class="btn">بحث</button>
+      </form>
+    </section>
+
+    <div class="ornament">❁ ❁ ❁</div>
+
+    <!-- ===== شبكة بطاقات الشعراء ===== -->
+    <section class="poets-grid">
+
+      <!-- بطاقة شاعر: انسخ هذا الكتلة كاملة لإضافة شاعر جديد -->
+      <article class="poet-card">
+        <a href="poet-1.html">
+          <!-- ضع صورة الشاعر هنا: images/poets/almotanabi.jpg (يفضّل مقاس مربع 600×600) -->
+          <img src="images/poets/almotanabi.jpg" alt="صورة الشاعر المتنبي" onerror="this.style.display='none'">
+          <h3>أبو الطيب المتنبي</h3>
+          <span class="era">العصر العباسي</span>
+        </a>
+      </article>
+
+      <article class="poet-card">
+        <a href="poet-2.html">
+          <!-- ضع صورة الشاعر هنا: images/poets/alqaes.jpg -->
+          <img src="images/poets/alqaes.jpg" alt="صورة الشاعر امرئ القيس" onerror="this.style.display='none'">
+          <h3>امرؤ القيس</h3>
+          <span class="era">العصر الجاهلي</span>
+        </a>
+      </article>
+       <article class="poet-card">
+        <a href="poet-3.html">
+          <img src="images/poets/الجواهري.jpg" alt="صورة الشاعر الجواهري" onerror="this.style.display='none'">
+          <h3>    محمد مهدي الجواهري</h3>
+          <span class="era">نهر العراق الثالث</span>
+        </a>
+      </article>
+      <!-- بطاقة مؤقتة "قريباً": احذفها أو استبدلها ببطاقة شاعر حقيقية -->
+      <article class="poet-card soon">
+        <h3>شاعر جديد</h3>
+        <span class="era">قريباً</span>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© رواق — منصة الشعر والأدب</p>
+  </footer>
+
+</body>
+</html>
